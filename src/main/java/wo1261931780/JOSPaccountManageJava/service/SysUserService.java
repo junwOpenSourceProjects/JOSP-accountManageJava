@@ -1,7 +1,7 @@
 package wo1261931780.JOSPaccountManageJava.service;
 
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 import wo1261931780.JOSPaccountManageJava.entity.SysUser;
 
 /**
