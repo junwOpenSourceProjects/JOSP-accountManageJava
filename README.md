@@ -4,7 +4,7 @@
 
 ## 项目简介
 
-JOSP-accountManageJava 是一个基于 Spring Boot 3 的账户管理系统后端，提供用户管理、角色管理、部门管理等核心功能。
+JOSP-accountManageJava 是一个基于 Spring Boot 4.2.1 的账户管理系统后端，提供用户管理、角色管理、部门管理等核心功能。
 
 **相关项目**：[JOSP-accountManagerVue3](../JOSP-accountManagerVue3)（前端项目）
 
