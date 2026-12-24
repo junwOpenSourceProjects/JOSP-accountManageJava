@@ -13,13 +13,13 @@ JOSP-accountManageJava 是一个基于 Spring Boot 4.2.1 的账户管理系统�
 | 技术 | 版本 | 说明 |
 |-----|------|-----|
 | Java | 25 | 编程语言 |
-| Spring Boot | 3.5.3 | 基础框架 |
+| Spring Boot | 4.2.1 | 基础框架 |
 | Spring Security | - | 安全框架 |
-| MyBatis-Plus | 3.5.16 | ORM框架 |
+| MyBatis-Plus | 3.5.19 | ORM框架 |
 | MySQL | 8.0 | 数据库 |
-| Knife4j | 4.5.0 | API文档 |
+| Knife4j | 5.0.0 | API文档 |
 | JWT | 0.13.0 | Token认证 |
-| Hutool | 5.8.41 | 工具库 |
+| Hutool | 5.8.48 | 工具库 |
 
 ## 核心功能
 
